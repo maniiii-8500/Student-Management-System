@@ -1,0 +1,9 @@
+# This project uses 100% Python Standard Library modules only:
+# - tkinter & tkinter.ttk (Graphical User Interface)
+# - sqlite3 (Embedded Relational Database)
+# - csv (Performance Report Export)
+# - dataclasses (Structured Domain Entities)
+# - logging (Application Diagnostics)
+# - unittest (Automated Test Suite)
+#
+# Requires Python 3.10+ (tested on Python 3.14). No third-party packages needed.
